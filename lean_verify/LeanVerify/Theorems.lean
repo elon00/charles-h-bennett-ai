@@ -1,0 +1,7 @@
+import LeanVerify.Refinement
+namespace LeanVerify
+#print axioms charles_h_bennett_ai_curve_price_nonzero
+#print axioms charles_h_bennett_ai_unauthorized_disburse_rejected
+#print axioms charles_h_bennett_ai_over_reserve_disburse_rejected
+#print axioms charles_h_bennett_ai_disburse_conserves_reserve
+end LeanVerify
